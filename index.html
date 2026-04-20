@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiendat &lt;3 Baoanh</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // DÁN PUBLIC KEY CỦA BẠN VÀO ĐÂY
+            emailjs.init("3piQy01A-0HZZWuqY");
+        })();
+    </script>
+</head>
+<body>
+    <div id="annd">
+        <div class="gt">Mụt chiếc web cute dành cho vợ iu của Tdat &lt;3</div>
+        <div class="heart" onclick="fadeOut()">
+            <span class="notice">em bấm ở đâyy</span>
+        </div>
+    </div>
+
+    <div id="options-screen" class="hidden">
+        <div class="btn-container">
+            <div class="option-item">
+                <button class="nut2" onclick="handleDoi()">😡</button>
+                <p class="caption">nếu vợ dỗi anh hãy bấm cho anh biết nhé</p>
+                <p class="count-text">số lần vợ đã dỗi: <span id="count-doi">0</span></p>
+            </div>
+
+            <div class="option-item">
+                <button class="nut1" onclick="handleNho()">💖</button>
+                <p class="caption">nhớ thì bấm nút này để gửi mail tự động cho chồng nhé</p>
+            </div>
+        </div>
+
+        <div id="container-binh">
+            <div id="binh">
+                <div id="water"></div>
+            </div>
+            <div id="repair-box" class="hidden">
+                <div class="repair-frame">
+                    <button onclick="repairBinh()" class="repair-btn">sửa bình chứ đừng chia tay nhé vợ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
